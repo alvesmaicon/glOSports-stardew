@@ -6,5 +6,7 @@ NAME=Stardew Valley
 DESCRIPTION=Your own copy from Steam (compatibility branch): put it in HOME, as a folder or a zip, and open this
 DESCRIPTION_pt-BR=A sua cópia da Steam (ramo compatibility): coloque na HOME, como pasta ou zip, e abra aqui
 COMMAND=sh stardew.sh
+# stays on Mesa's lima where goodluckOS can run apps on ARM's Mali driver: held back by the CPU, it is slower there
+GPU=lima
 ICON=icon.png
 VERSION=@VERSION@
